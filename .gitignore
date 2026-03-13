@@ -1,0 +1,8 @@
+.env
+.env.*
+venv/
+__pycache__/
+*.db
+projects/*/outputs/
+projects/*/memory.json
+.python-version
